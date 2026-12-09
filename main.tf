@@ -9,5 +9,5 @@ resource "aws_instance" "my_ec2" {
 
   tags = {
     Name = "server-${count.index}"
-  } # Ec2 module
+  }
 }
